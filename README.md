@@ -5,7 +5,12 @@
 -->
 
 <p align="center">
-  <img src="assets/screen.svg" width="100%" alt="saharshbaiju — animated ASCII profile: name decoded from noise, spinning Earth, htop, ps aux, contribution hexdump and a lensed black hole">
+  <img src="assets/screen.svg" width="100%" alt="Saharsh Baiju: primary maintainer of Tandem, an open-source app that turns an Android phone into a low-latency second monitor for Linux. Animated ASCII profile with name, spinning Earth, language meters, recent repos and contribution stats.">
+</p>
+
+<p align="center">
+  <b>Saharsh Baiju</b> · primary maintainer of <a href="https://github.com/saharshbaiju/tandem"><b>Tandem</b></a>: use an Android phone as a real, low-latency second monitor for Linux (Hyprland, GNOME, KDE)<br>
+  Python · Kotlin · Linux graphics and video streaming · amFOSS, Amrita Vishwa Vidyapeetham, Amritapuri, India
 </p>
 
 <p align="center">
